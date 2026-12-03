@@ -1,35 +1,35 @@
 {
-  "updated_at_utc": "2026-12-02T00:11:33.843601+00:00",
-  "last_successful_sync_utc": "2026-12-02T00:11:33.843601+00:00",
-  "incremental_from_utc": "2026-11-30T05:13:54.155861+00:00",
+  "updated_at_utc": "2026-12-03T05:22:24.718910+00:00",
+  "last_successful_sync_utc": "2026-12-03T05:22:24.718910+00:00",
+  "incremental_from_utc": "2026-12-01T12:11:33.843601+00:00",
   "mode": "incremental",
   "retention_days": 90,
   "opportunities": 65,
-  "new_or_updated_in_run": 3,
-  "duration_seconds": 404,
+  "new_or_updated_in_run": 0,
+  "duration_seconds": 34,
   "diagnostics": {
-    "atom_pages": 10,
-    "reviewed": 4414,
-    "within_period": 3926,
-    "cv_local": 467,
-    "thematic": 3
+    "atom_pages": 6,
+    "reviewed": 2026,
+    "within_period": 1832,
+    "cv_local": 43,
+    "thematic": 0
   },
   "by_source": {
-    "PLACSP - agregadas": {
-      "paginas": 3,
-      "expedientes_revisados": 1238,
-      "dentro_periodo": 1088,
-      "cv_locales": 21,
+    "PLACSP - perfiles": {
+      "paginas": 1,
+      "expedientes_revisados": 183,
+      "dentro_periodo": 0,
+      "cv_locales": 0,
       "tematicos": 0,
       "oportunidades": 0
     },
-    "PLACSP - perfiles": {
-      "paginas": 7,
-      "expedientes_revisados": 3176,
-      "dentro_periodo": 2838,
-      "cv_locales": 446,
-      "tematicos": 3,
-      "oportunidades": 3
+    "PLACSP - agregadas": {
+      "paginas": 5,
+      "expedientes_revisados": 1843,
+      "dentro_periodo": 1832,
+      "cv_locales": 43,
+      "tematicos": 0,
+      "oportunidades": 0
     }
   },
   "errors": []
