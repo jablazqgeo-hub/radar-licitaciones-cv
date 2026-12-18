@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-17T11:50:48.732668+00:00",
-  "last_successful_sync_utc": "2026-12-17T11:50:48.732668+00:00",
-  "incremental_from_utc": "2026-12-16T04:11:25.864438+00:00",
+  "updated_at_utc": "2026-12-18T11:32:25.432330+00:00",
+  "last_successful_sync_utc": "2026-12-18T11:32:25.432330+00:00",
+  "incremental_from_utc": "2026-12-16T23:50:48.732668+00:00",
   "mode": "incremental",
   "retention_days": 90,
   "opportunities": 64,
   "new_or_updated_in_run": 0,
-  "duration_seconds": 98,
+  "duration_seconds": 168,
   "diagnostics": {
     "atom_pages": 3,
     "reviewed": 512,
